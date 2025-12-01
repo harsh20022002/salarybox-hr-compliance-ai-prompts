@@ -44,7 +44,7 @@ Perfect for:
 [SalaryBox](https://www.salarybox.in) helps 50,000+ Indian businesses automate payroll, attendance, compliances (PF, ESI, TDS, PT), and HR tasks in one app.
 
 Website → https://www.salarybox.in  
-Free trial → https://app.salarybox.in  
+Free trial → https://play.google.com/store/apps/details?id=in.product.salary&hl=en_IN 
 
 ## Maintained by
 SalaryBox (https://salarybox.in/)  
